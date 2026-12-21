@@ -75,16 +75,16 @@ var spreadsheet = `arab-ckb	key	ipa	ipa+	translit	transc	kbd	class	status	type	u
 ›	>			›			Pf	?	quotation mark					U+2019: RIGHT SINGLE QUOTATION MARK	
 ”	>			”	”		Pf		quotation mark					U+201D: RIGHT DOUBLE QUOTATION MARK	
 ’	>			’	’		Pf	?	quotation mark					U+2019: RIGHT SINGLE QUOTATION MARK	
-۱		1		1	1				digit					U+06F1: EXTENDED ARABIC-INDIC DIGIT ONE	
-۲		2		2	2				digit					U+06F2: EXTENDED ARABIC-INDIC DIGIT TWO	
-۳		3		3	3				digit					U+06F3: EXTENDED ARABIC-INDIC DIGIT THREE	
-۴		4		4	4				digit					U+06F4: EXTENDED ARABIC-INDIC DIGIT FOUR	
-۵		5		5	5				digit					U+06F5: EXTENDED ARABIC-INDIC DIGIT FIVE	
-۶		6		6	6				digit					U+06F6: EXTENDED ARABIC-INDIC DIGIT SIX	
-۷		7		7	7				digit					U+06F7: EXTENDED ARABIC-INDIC DIGIT SEVEN	
-۸		8		8	8				digit					U+06F8: EXTENDED ARABIC-INDIC DIGIT EIGHT	
-۹		9		9	9				digit					U+06F9: EXTENDED ARABIC-INDIC DIGIT NINE	
-۰		0		0	0				digit					U+06F0: EXTENDED ARABIC-INDIC DIGIT ZERO	
+١		1		1	1				digit					U+0661: ARABIC-INDIC DIGIT ONE	
+٢		2		2	2				digit					U+0662: ARABIC-INDIC DIGIT TWO	
+٣		3		3	3				digit					U+0663: ARABIC-INDIC DIGIT THREE	
+٤		4		4	4				digit					U+0664: ARABIC-INDIC DIGIT FOUR	
+٥		5		5	5				digit					U+0665: ARABIC-INDIC DIGIT FIVE	
+٦		6		6	6				digit					U+0666: ARABIC-INDIC DIGIT SIX	
+٧		7		7	7				digit					U+0667: ARABIC-INDIC DIGIT SEVEN	
+٨		8		8	8				digit					U+0668: ARABIC-INDIC DIGIT EIGHT	
+٩		9		9	9				digit					U+0669: ARABIC-INDIC DIGIT NINE	
+٠		0		0	0				digit					U+0660: ARABIC-INDIC DIGIT ZERO	
 															
 \u200C	=			ₓ			Cf		zwnj					U+200C: ZERO WIDTH NON-JOINER	
 \u200D	=			₊			Cf		zwj					U+200D: ZERO WIDTH JOINER	
