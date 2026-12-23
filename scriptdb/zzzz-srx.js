@@ -170,7 +170,7 @@ var spreadsheet = `six	key	ipa	ipa+	ipaOther	translit	transc	kbd	class	status	ty
 9	9				9	9		Nd	?	digit				U+0039: DIGIT NINE		
 `																
 																
-latinPanel = 'ä bʷ č'																
+latinPanel = ' ̃ ạ ạ̄ aː ā ɖ ḍ ʤ d͡ʒ eː ē ə əː ə̄ ɡ g͟h ʰ ḥ iː ī ɨ ɨː ʲ kʰ k͟h oː ɔ ɔː ɔ̄ pʰ ṛ ɽ ʃ ś s̱ ṣ ʈ ṭ ʧ t͡ʃ tʰ ʈʰ t͡ʃʰ ʧʰ uː ū'																
 																
 var cols = {																
 key: 1,																
