@@ -3,23 +3,23 @@ var spreadsheet = `six	key	ipa	ipa+	ipaOther	translit	transc	kbd	class	status	ty
 \u{11868}	p	p			p	p		Lo		consonant				U+11868: SIRMAURI LETTER PA		
 \u{1186A}	b	b			b	b		Lo		consonant				U+1186A: SIRMAURI LETTER BA		
 \u{11863}	t	t			t	t		Lo		consonant				U+11863: SIRMAURI LETTER TA		
-\u{11859}	c	t͡ʃ			c	c		Lo		consonant				U+11859: SIRMAURI LETTER CA		
+\u{11859}	c	t͡ʃ			ʧ	c		Lo		consonant				U+11859: SIRMAURI LETTER CA		
 \u{11865}	d	d			d	d		Lo		consonant				U+11865: SIRMAURI LETTER DA		
-\u{1185B}	j	d͡ʒ			j	j		Lo		consonant				U+1185B: SIRMAURI LETTER JA		
-\u{1185E}	t	ʈ			tt	tt		Lo		consonant				U+1185E: SIRMAURI LETTER TTA		
-\u{11860}	d	ɖ			dd	dd		Lo		consonant				U+11860: SIRMAURI LETTER DDA		
+\u{1185B}	j	d͡ʒ			ʤ	j		Lo		consonant				U+1185B: SIRMAURI LETTER JA		
+\u{1185E}	t	ʈ			ʈ	tt		Lo		consonant				U+1185E: SIRMAURI LETTER TTA		
+\u{11860}	d	ɖ			ɖ	dd		Lo		consonant				U+11860: SIRMAURI LETTER DDA		
 \u{11854}	k	k			k	k		Lo		consonant				U+11854: SIRMAURI LETTER KA		
-\u{11856}	g	g			g	g		Lo		consonant				U+11856: SIRMAURI LETTER GA		
-\u{11869}	p	pʰ			ph	ph		Lo		consonant				U+11869: SIRMAURI LETTER PHA		
-\u{1186B}	b	bʰ			bh	bh		Lo		consonant				U+1186B: SIRMAURI LETTER BHA		
-\u{11864}	t	tʰ			th	th		Lo		consonant				U+11864: SIRMAURI LETTER THA		
-\u{1185A}	c	t͡ʃʰ			ch	ch		Lo		consonant				U+1185A: SIRMAURI LETTER CHA		
-\u{11866}	d	dʰ			dh	dh		Lo		consonant				U+11866: SIRMAURI LETTER DHA		
-\u{1185C}	j	d͡ʒʰ			jh	jh		Lo		consonant				U+1185C: SIRMAURI LETTER JHA		
-\u{1185F}	t	ʈʰ			tth	tth		Lo		consonant				U+1185F: SIRMAURI LETTER TTHA		
-\u{11861}	d	ɖʰ			ddh	ddh		Lo		consonant				U+11861: SIRMAURI LETTER DDHA		
-\u{11855}	k	kʰ			kh	kh		Lo		consonant				U+11855: SIRMAURI LETTER KHA		
-\u{11857}	g	gʰ			gh	gh		Lo		consonant				U+11857: SIRMAURI LETTER GHA		
+\u{11856}	g	ɡ			g	g		Lo		consonant				U+11856: SIRMAURI LETTER GA		
+\u{11869}	p	pʰ			pʰ	ph		Lo		consonant				U+11869: SIRMAURI LETTER PHA		
+\u{1186B}	b	bʰ			bʰ	bh		Lo		consonant				U+1186B: SIRMAURI LETTER BHA		
+\u{11864}	t	tʰ			tʰ	th		Lo		consonant				U+11864: SIRMAURI LETTER THA		
+\u{1185A}	c	t͡ʃʰ			ʧʰ	ch		Lo		consonant				U+1185A: SIRMAURI LETTER CHA		
+\u{11866}	d	dʰ			dʰ	dh		Lo		consonant				U+11866: SIRMAURI LETTER DHA		
+\u{1185C}	j	d͡ʒʰ			ʤʰ	jh		Lo		consonant				U+1185C: SIRMAURI LETTER JHA		
+\u{1185F}	t	ʈʰ			ʈʰ	tth		Lo		consonant				U+1185F: SIRMAURI LETTER TTHA		
+\u{11861}	d	ɖʰ			ɖʰ	ddh		Lo		consonant				U+11861: SIRMAURI LETTER DDHA		
+\u{11855}	k	kʰ			kʰ	kh		Lo		consonant				U+11855: SIRMAURI LETTER KHA		
+\u{11857}	g	ɡʰ			gʰ	gh		Lo		consonant				U+11857: SIRMAURI LETTER GHA		
 \u{11873}	s	s			s	s		Lo		consonant				U+11873: SIRMAURI LETTER SA		
 \u{11874}	h	h			h	h		Lo		consonant				U+11874: SIRMAURI LETTER HA		
 \u{1186C}	m	m			m	m		Lo		consonant				U+1186C: SIRMAURI LETTER MA		
@@ -27,7 +27,7 @@ var spreadsheet = `six	key	ipa	ipa+	ipaOther	translit	transc	kbd	class	status	ty
 \u{11862}	n	ɳ			ɳ	ṇ		Lo		consonant				U+11862: SIRMAURI LETTER NNA		
 \u{1186E}	r	r			r	r		Lo		consonant				U+1186E: SIRMAURI LETTER RA		
 \u{1186F}	l	l			l	l		Lo		consonant				U+1186F: SIRMAURI LETTER LA		
-\u{1186D}	y	j			y	y		Lo		consonant				U+1186D: SIRMAURI LETTER YA		
+\u{1186D}	y	j			j	y		Lo		consonant				U+1186D: SIRMAURI LETTER YA		
 																
 \u{11877}	i	iː			ī	ī		Mc		vowel sign				U+11877: SIRMAURI VOWEL SIGN II		
 \u{11878}	u	u			u	u		Mn		vowel sign				U+11878: SIRMAURI VOWEL SIGN U		
